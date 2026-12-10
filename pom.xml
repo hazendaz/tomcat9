@@ -64,7 +64,7 @@
         <logback-access.version>1.6.8</logback-access.version>
         <tomcat.version>9.0.125</tomcat.version>
         <tomcat-config.version>9.0.124</tomcat-config.version>
-        <tomcat-slf4j-logback.version>9.0.123.1</tomcat-slf4j-logback.version>
+        <tomcat-slf4j-logback.version>9.0.124</tomcat-slf4j-logback.version>
 
         <!-- Psi Probe Tomcat Manager -->
         <psi-probe.version>4.7.0</psi-probe.version>
